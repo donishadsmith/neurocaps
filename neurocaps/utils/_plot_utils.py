@@ -163,7 +163,7 @@ class MatrixVisualizer:
         )
 
         # Add Border; returns display if border in `plot_dict` is Falsy
-        display = PlotFuncs.border(display, plot_dict, df.shape[1], df.shape[0])
+        display = PlotFuncs.border(display, plot_dict, df.shape[0], df.shape[1])
 
         # Modify label sizes
         display = PlotFuncs.label_size(display, plot_dict)
